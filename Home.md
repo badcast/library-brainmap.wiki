@@ -54,4 +54,4 @@ Contributions are welcome! If you encounter issues or have suggestions for impro
 
 ## License
 
-This project is licensed under the GNU General Public License v3 (GPL-3.0)
+This project is licensed under the MIT
